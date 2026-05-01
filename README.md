@@ -1,8 +1,10 @@
 # SimpleRequest
 
+**Alpha — v0.1.0.** This module is in early testing. The API may change before a stable release. Feedback and bug reports are welcome.
+
 A modern HTTP request handler for ProcessWire that provides an expressive, type-safe API for accessing request data. Handle form inputs, headers, files, cookies, JSON payloads, HTMX requests, and client information with an elegant, fluent interface - all while maintaining ProcessWire's philosophy of simplicity.
 
-The Request lives at `SimpleWire\Request\Request` and can be installed standalone or as part of the [SimpleWire](../SimpleWire/README.md) suite.
+The Request lives at `SimpleWire\Request\Request` and can be installed standalone or as part of the **SimpleWire** suite.
 
 ## Features
 

@@ -14,7 +14,7 @@ class SimpleRequest extends WireData implements Module
     {
         return [
             'title'    => 'SimpleRequest',
-            'version'  => '1.0.0',
+            'version'  => '0.1.0',
             'summary'  => 'HTTP request abstraction with input handling, validation, and content negotiation.',
             'icon'     => 'inbox',
             'author'   => 'WireCodex',
